@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abu Telha Portfolio</title>
+
+```
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #0f172a;
+        color: #f1f5f9;
+        line-height: 1.6;
+    }
+
+    header {
+        background: #020617;
+        padding: 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 2rem;
+        color: #38bdf8;
+    }
+
+    header p {
+        color: #94a3b8;
+    }
+
+    /* NAV */
+    nav {
+        margin-top: 10px;
+    }
+
+    nav a {
+        color: #f1f5f9;
+        margin: 0 10px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #38bdf8;
+    }
+
+    /* MOBILE MENU */
+    .menu-btn {
+        display: none;
+        font-size: 22px;
+        cursor: pointer;
+        color: white;
+    }
+
+    section {
+        padding: 40px 15px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h2 {
+        margin-bottom: 15px;
+        color: #38bdf8;
+    }
+
+    .project-card {
+        background: #1e293b;
+        padding: 15px;
+        margin: 10px 0;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+    .project-card:hover {
+        background: #334155;
+        transform: scale(1.02);
+    }
+
+    .contact p i {
+        margin-right: 8px;
+        color: #38bdf8;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #020617;
+        color: #94a3b8;
+    }
+
+    /* MOBILE DESIGN */
+    @media (max-width: 600px) {
+        nav {
+            display: none;
+            flex-direction: column;
+            background: #020617;
+            margin-top: 10px;
+        }
+
+        nav a {
+            display: block;
+            margin: 10px 0;
+        }
+
+        .menu-btn {
+            display: block;
+            margin-top: 10px;
+        }
+    }
+</style>
+```
+
+</head>
+<body>
+
+<header>
+    <h1><i class="fa-solid fa-code"></i> Abu Telha</h1>
+    <p>Web Developer | Designer | Freelancer</p>
+
+```
+<div class="menu-btn" onclick="toggleMenu()">
+    <i class="fa-solid fa-bars"></i>
+</div>
+
+<nav id="navMenu">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+```
+
+</header>
+
+<section id="about">
+    <h2><i class="fa-solid fa-user"></i> About Me</h2>
+    <p>Hello! I'm Abu Telha, a passionate web developer who loves creating modern and responsive websites using HTML, CSS, and JavaScript.</p>
+</section>
+
+<section id="projects">
+    <h2><i class="fa-solid fa-laptop-code"></i> Projects</h2>
+
+```
+<div class="project-card">
+    <h3>Project 1</h3>
+    <p>Simple responsive website design.</p>
+</div>
+
+<div class="project-card">
+    <h3>Project 2</h3>
+    <p>Portfolio website with modern UI.</p>
+</div>
+```
+
+</section>
+
+<section id="contact" class="contact">
+    <h2><i class="fa-solid fa-envelope"></i> Contact</h2>
+    <p><i class="fa-solid fa-envelope"></i> your@email.com</p>
+    <p><i class="fa-solid fa-phone"></i> +91 XXXXX XXXXX</p>
+</section>
+
+<footer>
+    <p>© 2026 Abu Telha. All rights reserved.</p>
+</footer>
+
+<script>
+    function toggleMenu() {
+        const menu = document.getElementById("navMenu");
+        if (menu.style.display === "flex") {
+            menu.style.display = "none";
+        } else {
+            menu.style.display = "flex";
+        }
+    }
+</script>
+
+</body>
+</html>
